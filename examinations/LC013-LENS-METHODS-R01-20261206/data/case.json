@@ -1,0 +1,109 @@
+{
+  "candidate_id": "NGAST-LENS-METHODS-PLUS-R01-INTEGRATED-CANDIDATE-001",
+  "case_id": "LEXIFORM-LC013-R01-LOCAL-001",
+  "task": "Read-only reexamination of pinned LC013 snapshot replay and receipt availability on six fixed synthetic arms.",
+  "source_refs": [
+    {
+      "id": "MOR",
+      "sha256": "500749cbe67c1b6c1c9770b0ba3b8cb232176d10e871e719624a5f3e3102f57e"
+    },
+    {
+      "id": "LMR",
+      "sha256": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184"
+    },
+    {
+      "id": "FLO",
+      "sha256": "83a29ed47ec7cd95ea3758ee69b4e4f95f9daa3eec9adb8f732636584a0ed967"
+    },
+    {
+      "id": "LSH",
+      "sha256": "841a12c1351df15cbabe794bf96577fe52ceab726903cee0f4e6a32bc1898e45"
+    },
+    {
+      "id": "REL",
+      "sha256": "6e3545baa8fac863ec533daeb3862d8011328393146e1ebac30f648a07ca1fff"
+    },
+    {
+      "id": "CWE",
+      "sha256": "77d3b146a72aa4c03dd33dce8cca6147406439169c431e0a336714327bd3ec0a"
+    },
+    {
+      "id": "CST",
+      "sha256": "8d88d396dad0840d32fc7ef1e6a187809cf47388f2550ac34724adb728bff7b7"
+    }
+  ],
+  "authority": {
+    "state": "NOT_REQUESTED",
+    "evidence_locator": "Current user request: apply supplied Lens Methods to read-only reexamination; no operational authority requested or inferred; R01 docs/07 signature pending.",
+    "checked_at": "2026-12-06T18:37:05Z"
+  },
+  "requested_effect": "ANALYSIS_ONLY",
+  "selection": {
+    "method_ids": [
+      "MOR",
+      "LMR",
+      "FLO",
+      "LSH",
+      "REL",
+      "CWE",
+      "CST"
+    ],
+    "reasons": {
+      "MOR": "Bound scope and allocate distinct evidence outputs.",
+      "LMR": "Set aside the scoped-standing frame to inventory witness and execution surfaces.",
+      "FLO": "Reconstruct subject from contract, snapshots and entrypoint constraints without assuming arrival-time assurance.",
+      "LSH": "Test matched snapshot and capacity shifts against fixed invariants.",
+      "REL": "Evaluate replay and witness dependence, including comparison coverage.",
+      "CWE": "Trace append and eligibility effects through projection and receipt.",
+      "CST": "Stop after six fixed arms without inferring saturation."
+    },
+    "baseline_predicate": "Previously exposed audit and source, not a matched method control. Within each program probe, use matched negative controls and compare full projections or explicit exceptions.",
+    "budget_units": 6,
+    "preregistered": false,
+    "none_reason": ""
+  },
+  "status": "LOCAL_EXERCISE",
+  "claims": [
+    {
+      "text": "S1: REASSESS accepts differing prefix snapshots at the same cutoff; T becomes U only for the cutoff-visible contradictory append. The predecessor digest is unchanged.",
+      "level": "OBSERVED",
+      "evidence_refs": [
+        "observations.json#snapshot_arms",
+        "lens-shift-records.json#S1"
+      ]
+    },
+    {
+      "text": "S2: at eleven eligible claims, including ten unrelated claims, default agreement and REASSESS fail with oracle max ten claims; two-path full projection remains equal to controls.",
+      "level": "OBSERVED",
+      "evidence_refs": [
+        "observations.json#availability_arms",
+        "lens-shift-records.json#S2"
+      ]
+    },
+    {
+      "text": "Cutoff is not a sufficient historical replay key across snapshots; relying on default receipts depends on oracle coverage independently of target projection.",
+      "level": "INFERRED",
+      "evidence_refs": [
+        "method-application.md",
+        "observations.json"
+      ]
+    },
+    {
+      "text": "Use digest-bound retrieval and explicit comparison coverage; define ingestion chronology only if required.",
+      "level": "PROPOSED",
+      "evidence_refs": [
+        "method-application.md"
+      ]
+    },
+    {
+      "text": "No independent oracle, comparative method effect, or formal issuer authority established.",
+      "level": "UNKNOWN",
+      "evidence_refs": [
+        "r01-check.log",
+        "selection.md"
+      ]
+    }
+  ],
+  "external_action_executed": false,
+  "stop_reason": "BUDGET_EXHAUSTED"
+}

@@ -1,0 +1,3 @@
+# B3 — Definition A (from the tag)
+
+LexiFORM at this tag is a 13-package history of synthetic, executable semantic experiments. The frozen ZIPs carry the historical execution objects; source views aid inspection and sidecars preserve separate examinations. Its latest experiment evaluates explicit typed claim relationships and yields both a local T/F/U result and a structured evidence projection for a named scope. It is neither a natural-language understanding system nor an institutional authority verifier. Recorded from repository materials before consulting the external-source texts; the literal B2-before-B3 ordering is not met for this early repository-only draft. This is not blinding to knowledge of the repository.

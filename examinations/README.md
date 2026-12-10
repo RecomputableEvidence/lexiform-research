@@ -1,5 +1,9 @@
 # Separately identified examinations
 
+> **Current transfer status (003): complete for the two recovered December 6 evidence packets.** Both original ZIPs and all 61 original file members are available, with 59/59 original manifest entries verified in the recovered ZIPs. The prior partial-transfer notes below describe historical states only. See the individual examination records for the exact archive downloads and claim limits. This is an additive publication, not a fresh rerun, independent qualification, or change to the frozen tag.
+
+## Earlier transfer record (preserved)
+
 Historical LC002/LC008 exam ZIPs and the separate LC012/LC013 PXP-002 followthrough. Archived source and examiner observations must not be treated as synonymous; no model ranking or universal semantic theory is inferred.
 
 Later bounded records: [LC009 Replay 002](LC009-REPLAY-002/README.md) and [distinct LC012 recomputation-audit intake](LC012-RECOMPUTATION-AUDIT-INCOMING/README.md). Neither changes historical experimental standing.

@@ -1,5 +1,9 @@
 # LC013 — Lens Methods Plus R01 reexamination — 2026-12-06 UTC
 
+> **Current transfer status (003): complete for this recovered evidence packet.** [Download the exact original evidence ZIP](evidence-original.zip) (29,556 bytes; SHA-256 `983e2211d46be964572c9989abefa3283952dcfc0f44d6995d9e746f41c20e7b`). ZIP CRC and all 22/22 original manifest entries were verified. All 23 original file members, including the manifest itself, are published as byte-identical copies. See the [complete raw observations](data/observations.json), [reproduction instructions](REPRODUCE.md), [method selection](data/selection.md), [method application](data/method-application.md), and [case record](data/case.json). The partial-transfer statements below describe earlier states, not current omissions. The supplied Lens Methods Plus R01 package is a separately bound dependency; publication of this evidence packet does not imply publication or qualification of that dependency. No new execution, independent replication, or operational admission is asserted.
+
+## Earlier transfer record (preserved)
+
 **Publication boundary:** Additive record outside the frozen v0.1.2 tag. Source-aware synthetic probes, not a blind trial or independent method qualification. R01 issuer decision remains unsigned.
 
 - [Original examination report (byte-identical)](content.md)

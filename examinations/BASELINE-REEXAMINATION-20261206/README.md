@@ -1,5 +1,9 @@
 # Tagged-baseline reexamination — 2026-12-06 UTC
 
+> **Current transfer status (003): complete for this recovered evidence packet.** [Download the exact original evidence ZIP](evidence-original.zip) (45,576 bytes; SHA-256 `ec259e395b11947f5a1a1edfbd60f14fa5a3b3ad3923d0a0370d79981182e3cc`). ZIP CRC and all 37/37 original manifest entries were verified. All 38 original file members, including the manifest itself, are also published as individual byte-identical copies. The original README and manifest are exposed as `ORIGINAL_PACKET_README.md` and `ORIGINAL_SHA256SUMS.txt` to avoid changing either the historical files or this publication wrapper. For unchanged original paths and direct manifest verification, use the ZIP. See [all replay logs](data/replay/), [run record](data/run-record.md), [reviewer handoff](handoff.md), and [remediation plan](remediation.md). The partial-transfer statements below describe earlier states, not current omissions. No new experiment or external qualification is asserted.
+
+## Earlier transfer record (preserved)
+
 **Publication boundary:** Additive supplementary record, not part of the October 19 frozen v0.1.2 tag. No historical result is superseded; no independent qualification or deployment authority is established.
 
 - [Original examination report (byte-identical)](content.md).

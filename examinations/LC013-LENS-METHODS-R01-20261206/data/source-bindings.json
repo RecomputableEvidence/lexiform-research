@@ -1,0 +1,79 @@
+{
+  "MOR": {
+    "id": "MOR",
+    "name": "Methods Orchestrator",
+    "kind": "coordination",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/orchestrator.txt",
+    "preserved_path": "sources/core/orchestrator.txt",
+    "size_bytes": 625,
+    "sha256": "500749cbe67c1b6c1c9770b0ba3b8cb232176d10e871e719624a5f3e3102f57e",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  },
+  "LMR": {
+    "id": "LMR",
+    "name": "Lens Removal",
+    "kind": "analysis",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/lens_removal.txt",
+    "preserved_path": "sources/core/lens_removal.txt",
+    "size_bytes": 389,
+    "sha256": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  },
+  "FLO": {
+    "id": "FLO",
+    "name": "Flesh Out",
+    "kind": "analysis",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/fleshout.txt",
+    "preserved_path": "sources/core/fleshout.txt",
+    "size_bytes": 545,
+    "sha256": "83a29ed47ec7cd95ea3758ee69b4e4f95f9daa3eec9adb8f732636584a0ed967",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  },
+  "LSH": {
+    "id": "LSH",
+    "name": "Lens Shift",
+    "kind": "analysis",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/LENS-SHIFT-METHOD-SPEC-v0.1.4-CANDIDATE.md",
+    "preserved_path": "sources/core/LENS-SHIFT-METHOD-SPEC-v0.1.4-CANDIDATE.md",
+    "size_bytes": 54383,
+    "sha256": "841a12c1351df15cbabe794bf96577fe52ceab726903cee0f4e6a32bc1898e45",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  },
+  "REL": {
+    "id": "REL",
+    "name": "Reliance",
+    "kind": "analysis",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/reliance.txt",
+    "preserved_path": "sources/core/reliance.txt",
+    "size_bytes": 540,
+    "sha256": "6e3545baa8fac863ec533daeb3862d8011328393146e1ebac30f648a07ca1fff",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  },
+  "CWE": {
+    "id": "CWE",
+    "name": "Consequence Weaving",
+    "kind": "analysis",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/Consequence_Weaving_NGAST-CW-001_candidate_v0.1.md",
+    "preserved_path": "sources/core/Consequence_Weaving_NGAST-CW-001_candidate_v0.1.md",
+    "size_bytes": 11802,
+    "sha256": "77d3b146a72aa4c03dd33dce8cca6147406439169c431e0a336714327bd3ec0a",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  },
+  "CST": {
+    "id": "CST",
+    "name": "Cumulative Stop",
+    "kind": "coordination",
+    "origin_archive_member": "Lens_Methods+/Lens_Set_Successor_v0.2.3.zip",
+    "origin_member": "Lens_Set_Successor_v0.2.3/sources/cumulative_stop.txt",
+    "preserved_path": "sources/core/cumulative_stop.txt",
+    "size_bytes": 653,
+    "sha256": "8d88d396dad0840d32fc7ef1e6a187809cf47388f2550ac34724adb728bff7b7",
+    "source_standing": "ORIGINAL_UNALTERED_NOT_ADOPTED"
+  }
+}

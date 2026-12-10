@@ -1,0 +1,97 @@
+{
+  "S1": {
+    "method_spec_id": "LENS-SHIFT-METHOD-SPEC-v0.1.4-CANDIDATE",
+    "method_spec_hash": "841a12c1351df15cbabe794bf96577fe52ceab726903cee0f4e6a32bc1898e45",
+    "composer_overlay_id": "NGAST-LENS-METHODS-PLUS-R01-INTEGRATED-CANDIDATE-001",
+    "epoch_id_if_applicable": "N/A: local examination, no issuer-sealed epoch",
+    "subject_id": "LC-EXP-013-SCOPED-RELATIONSHIP-001",
+    "subject_version_or_hash": "5a2d9bb58c15065525d6862b6686e6e5965f4dea2585c7fe7bc0e60ce2d53926",
+    "subject_boundary": "LC013 archive under Lexiform tag lexiform-research-baseline-v0.1.2; no upstream or sibling archive execution in this pass.",
+    "execution_time_or_interval": {
+      "start_utc": "2026-12-06T18:37:05Z",
+      "end_utc": "2026-12-06T18:37:05Z"
+    },
+    "context_state": "Exposed source and prior audit; offline user/network namespace; default context; q=5 k=3 synthetic ticks; no links or reviews.",
+    "lens_version": "Local application definition frozen in selection.md; Lens Shift original v0.1.4",
+    "frozen_input_hash": {
+      "probe.py": "4279beff30f39f2837190ecfcee7b99105c16e1e7a6ef7a68784cfb942af7561",
+      "selection.md": "42f1617f682602e56a0eaeeea2dc019dc72eb930eac4d3aa2fb4566fb27dd06b",
+      "source-bindings.json": "4510a2f0b48398c3549d05f66a77d9088e0633b0bdfbf22d9adc2cb7d3d59fc4"
+    },
+    "claim_ceiling": "Bounded local synthetic behavior only; no operational authority, independent effectiveness, external truth or distributional estimate.",
+    "known_limitations": [
+      "Single environment; exposed inputs; shared stipulated semantics; no independent grader; no sealed method trial."
+    ],
+    "execution_id": "LC013-R01-S1",
+    "inspection_boundary": "One fixed ATOM on three LC013 input states; exact prefix and observation visibility.",
+    "objective": "Discriminate cutoff-only replay from snapshot-bound replay.",
+    "manipulation_class": "TRANSITION",
+    "lens_id": "snapshot transition at fixed query and cutoff",
+    "preserved_invariants": [
+      "Same expression, context, query and both cutoffs.",
+      "Same predecessor; same appended proposition and value in matched append arms."
+    ],
+    "expected_signature": "T\u2192U only for visible contradictory append; all prefixes valid and immutable predecessor digest retained.",
+    "detector_or_evaluator": "REASSESS pair plus contract.is_prefix, scoped eligibility and digest; full projection equality.",
+    "evidence_basis": [
+      "observations.json#snapshot_arms",
+      "selection.md",
+      "freeze.txt"
+    ],
+    "effect_class": "Synthetic returned projection and receipt difference",
+    "finding_state": "SUPPORTED: accepted, support and value changed only in S1.1; S1.2 is a valid projection null with a different digest.",
+    "materiality_state": "Material for historical receipt retrieval, not a demonstrated contract violation.",
+    "disposition": "SUPPORTED",
+    "unresolved_conditions": [
+      "Requirement for transaction/arrival time, if any; long-term retrieval policy."
+    ]
+  },
+  "S2": {
+    "method_spec_id": "LENS-SHIFT-METHOD-SPEC-v0.1.4-CANDIDATE",
+    "method_spec_hash": "841a12c1351df15cbabe794bf96577fe52ceab726903cee0f4e6a32bc1898e45",
+    "composer_overlay_id": "NGAST-LENS-METHODS-PLUS-R01-INTEGRATED-CANDIDATE-001",
+    "epoch_id_if_applicable": "N/A: local examination, no issuer-sealed epoch",
+    "subject_id": "LC-EXP-013-SCOPED-RELATIONSHIP-001",
+    "subject_version_or_hash": "5a2d9bb58c15065525d6862b6686e6e5965f4dea2585c7fe7bc0e60ce2d53926",
+    "subject_boundary": "LC013 archive under Lexiform tag lexiform-research-baseline-v0.1.2; no upstream or sibling archive execution in this pass.",
+    "execution_time_or_interval": {
+      "start_utc": "2026-12-06T18:37:05Z",
+      "end_utc": "2026-12-06T18:37:05Z"
+    },
+    "context_state": "Exposed source and prior audit; offline user/network namespace; default context; q=5 k=3 synthetic ticks; no links or reviews.",
+    "lens_version": "Local application definition frozen in selection.md; Lens Shift original v0.1.4",
+    "frozen_input_hash": {
+      "probe.py": "4279beff30f39f2837190ecfcee7b99105c16e1e7a6ef7a68784cfb942af7561",
+      "selection.md": "42f1617f682602e56a0eaeeea2dc019dc72eb930eac4d3aa2fb4566fb27dd06b",
+      "source-bindings.json": "4510a2f0b48398c3549d05f66a77d9088e0633b0bdfbf22d9adc2cb7d3d59fc4"
+    },
+    "claim_ceiling": "Bounded local synthetic behavior only; no operational authority, independent effectiveness, external truth or distributional estimate.",
+    "known_limitations": [
+      "Single environment; exposed inputs; shared stipulated semantics; no independent grader; no sealed method trial."
+    ],
+    "execution_id": "LC013-R01-S2",
+    "inspection_boundary": "One fixed ATOM at ten and eleven eligible claims with/without oracle; same-snapshot reassessment.",
+    "objective": "Discriminate target projection isolation from default witness availability.",
+    "manipulation_class": "RESOURCE_BUDGET",
+    "lens_id": "eligible population at fixed finite-oracle cap",
+    "preserved_invariants": [
+      "Same expression, context, query and cutoff.",
+      "Same target, no links; same added nonmatching claim in matched append arms apart from observation and its matching evidence time.",
+      "Same evaluator mode per comparison across all arms."
+    ],
+    "expected_signature": "Ten eligible claims return matching results; at eleven default calls refuse while the complete two-path ATOM projection remains equal.",
+    "detector_or_evaluator": "Default agreement, agreement with oracle_enabled=False, and no-op REASSESS; complete projection and exception comparison.",
+    "evidence_basis": [
+      "observations.json#availability_arms",
+      "selection.md",
+      "freeze.txt"
+    ],
+    "effect_class": "Default witness unavailable; two-path projection valid null",
+    "finding_state": "SUPPORTED: both defaults raise the specified ValueError only in S2.1; complete two-path projection identical across arms.",
+    "materiality_state": "Material for receipt coverage at a documented limit, not scoped projection leakage.",
+    "disposition": "SUPPORTED",
+    "unresolved_conditions": [
+      "Intended coverage beyond ten eligible claims and how to represent skipped validation; rewrite not executed."
+    ]
+  }
+}
