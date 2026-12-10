@@ -21,3 +21,7 @@ Obtain the exact [LC013 archive](https://github.com/RecomputableEvidence/lexifor
 ## Custody and completeness
 
 Recovered original ZIP: `R01 evidence bundle — method records, raw results, and runnable probes.zip`, 29,556 bytes, SHA-256 `983e2211d46be964572c9989abefa3283952dcfc0f44d6995d9e746f41c20e7b`. ZIP CRC and all 22 internal manifest entries matched (manifest paths use a leading ./). This partial public evidence transfer includes exact report and selected source/log records, checked against the recovered bundle and Git blob identities. Full original ZIP, full raw results and remaining method records are not included. The original report's companion references are preserved. No new execution is claimed by this transfer; the focused probe is not a qualification of R01.
+
+## Supplementary transfer 002
+
+The [full original raw observations](data/observations.json) (all six arms and all 39 recorded checks) are now published byte-exact, together with the original [reproduction instructions](REPRODUCE.md), [22-entry source manifest](SHA256SUMS), execution timestamps, package/case validator logs, unit-test log and empty stderr record. The source manifest describes the entire original ZIP; the public directory still omits some method/custody records and the original ZIP itself. The earlier selected-observations summary is not a substitute for the full raw results now available. The transfer does not constitute a fresh rerun or independent qualification.

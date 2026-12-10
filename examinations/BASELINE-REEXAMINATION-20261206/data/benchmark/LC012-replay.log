@@ -1,0 +1,25 @@
+{
+  "experiment": "LC-EXP-012",
+  "workload": "24 fixed query variants over contested cycle episode",
+  "ledger_sha256": "6ffea5d5064512219296c4e4c37abece25d7467196750bfa1ffb17ee6b672dcb",
+  "controls": "list/AST precompiled; same full result projection; fresh evaluator each call",
+  "lexicon": {
+    "median_ms_per_query": 0.342941,
+    "min_ms": 0.320809,
+    "max_ms": 0.401287,
+    "median_peak_bytes": 19370,
+    "repetitions": 17,
+    "loops_per_repetition": 15,
+    "queries_per_loop": 24
+  },
+  "conventional_typed": {
+    "median_ms_per_query": 0.417908,
+    "min_ms": 0.400731,
+    "max_ms": 0.447361,
+    "median_peak_bytes": 123588,
+    "repetitions": 17,
+    "loops_per_repetition": 15,
+    "queries_per_loop": 24
+  },
+  "caveat": "Single-environment Python timing. No claim of LC-specific performance superiority."
+}

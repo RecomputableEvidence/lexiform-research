@@ -10,3 +10,5 @@ Later bounded records: [LC009 Replay 002](LC009-REPLAY-002/README.md) and [disti
 - [LC013 Lens Methods Plus R01 reexamination](LC013-LENS-METHODS-R01-20261206/README.md) — six source-aware controlled arms and verification-capacity observations.
 
 Additive records outside the frozen tag; exact reports and selected evidence published, full original evidence ZIPs not yet transferred. No historical promotion or independent qualification.
+
+Supplementary transfer 002 adds the full R01 raw observations, original package manifests, baseline scoped-probe results, strict release-check output, LC009 execution log, and further original execution records. Full original evidence ZIPs and some remaining member files are still outstanding.

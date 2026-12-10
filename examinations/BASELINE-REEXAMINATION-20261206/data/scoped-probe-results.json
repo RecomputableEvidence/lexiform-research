@@ -1,0 +1,578 @@
+{
+  "archive": "5a2d9bb58c15065525d6862b6686e6e5965f4dea2585c7fe7bc0e60ce2d53926",
+  "cases": {
+    "after_reviewer_expiry": {
+      "atom": {
+        "accepted": [
+          "b"
+        ],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [
+          "b>a"
+        ],
+        "defeated": [
+          "a"
+        ],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-r",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "T"
+      },
+      "q": 4
+    },
+    "at_link_expiry": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "U"
+      },
+      "q": 6
+    },
+    "before_link_expiry": {
+      "atom": {
+        "accepted": [
+          "b"
+        ],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [
+          "b>a"
+        ],
+        "defeated": [
+          "a"
+        ],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-r",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "T"
+      },
+      "q": 5
+    },
+    "conflict_not_visible": {
+      "atom": {
+        "accepted": [
+          "b"
+        ],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [
+          "b>a"
+        ],
+        "defeated": [
+          "a"
+        ],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-r",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "T"
+      },
+      "q": 3
+    },
+    "conflict_visible": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-no-right",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "U"
+      },
+      "context": "default",
+      "k": 4,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "U"
+      },
+      "q": 3
+    },
+    "earlier_before_review": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-yes-left"
+        ],
+        "undecided": [],
+        "value": "U"
+      },
+      "context": "default",
+      "k": 2,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "U"
+      },
+      "q": 3
+    },
+    "guard_false": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-no-right",
+          "e-yes-left"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "F"
+      },
+      "q": 3
+    },
+    "reassessment": {
+      "after": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-no-right",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "U"
+      },
+      "after_cutoff": 4,
+      "after_ledger_sha256": "7a090babcf97bd3b64f0cd5b654ad04c8873970cf104d263af4eaab741886152",
+      "before": {
+        "accepted": [
+          "b"
+        ],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [
+          "b>a"
+        ],
+        "defeated": [
+          "a"
+        ],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-r",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "before_cutoff": 3,
+      "before_ledger_sha256": "f7d068087618bc8e86a4b2c40a790eb01f6c28609fa92b43c4531871fc3be948",
+      "changed_fields": [
+        "accepted",
+        "admitted",
+        "attacks",
+        "defeated",
+        "pending",
+        "support",
+        "value"
+      ],
+      "context": "default",
+      "expression_sha256": "745dee695c4b174b9974f04a2d58daf9ea266d3772f616dd19539edc0a601918",
+      "operation": "REASSESS",
+      "predecessor_retained": true,
+      "query": 3
+    },
+    "rejections": {
+      "new_top_level_authority_events": "ledger: unexpected fields",
+      "retroactive_permission_list_edit": "history must append exact previous categories",
+      "second_admission": "at most one admission per relation"
+    },
+    "review_and_evidence_visible": {
+      "atom": {
+        "accepted": [
+          "b"
+        ],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [
+          "b>a"
+        ],
+        "defeated": [
+          "a"
+        ],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-r",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "T"
+      },
+      "q": 3
+    },
+    "review_only_cutoff_2": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "U"
+      },
+      "context": "default",
+      "k": 2,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "U"
+      },
+      "q": 3
+    },
+    "review_only_cutoff_3": {
+      "atom": {
+        "accepted": [
+          "b"
+        ],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [
+          "b>a"
+        ],
+        "defeated": [
+          "a"
+        ],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-r",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [
+          "r"
+        ],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "T"
+      },
+      "q": 3
+    },
+    "right_missing": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-yes-left"
+        ],
+        "undecided": [],
+        "value": "U"
+      },
+      "context": "default",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [
+          "r"
+        ],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "U"
+      },
+      "q": 3
+    },
+    "unpermitted_query_context": {
+      "atom": {
+        "accepted": [
+          "a",
+          "b"
+        ],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [
+          "e-a",
+          "e-b",
+          "e-yes-left",
+          "e-yes-right"
+        ],
+        "undecided": [],
+        "value": "T"
+      },
+      "context": "lab",
+      "k": 3,
+      "link": {
+        "accepted": [],
+        "admitted": [],
+        "attacks": [],
+        "defeated": [],
+        "disputed": [],
+        "pending": [],
+        "qualifiers": [],
+        "support": [],
+        "undecided": [],
+        "value": "F"
+      },
+      "q": 3
+    }
+  }
+}

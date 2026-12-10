@@ -1,0 +1,1360 @@
+{
+  "availability_arms": {
+    "S2.0": {
+      "default": {
+        "projection_or_receipt": {
+          "accepted": [
+            "a"
+          ],
+          "admitted": [],
+          "attacks": [],
+          "defeated": [],
+          "disputed": [],
+          "pending": [],
+          "qualifiers": [],
+          "support": [
+            "e-a"
+          ],
+          "undecided": [],
+          "value": "T"
+        }
+      },
+      "eligible": [
+        "a",
+        "noise-1",
+        "noise-2",
+        "noise-3",
+        "noise-4",
+        "noise-5",
+        "noise-6",
+        "noise-7",
+        "noise-8",
+        "noise-9"
+      ],
+      "eligible_count": 10,
+      "input_sha256": "5e1a0be19342ba4b0b95483f9c8ef671f832ed408758b29702e448bbd8a88620",
+      "ledger": {
+        "admissions": [],
+        "claims": [
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "a",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "sealed",
+            "source_id": "e-a",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-1",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-1",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-2",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-2",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-3",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-3",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-4",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-4",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-5",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-5",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-6",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-6",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-7",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-7",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-8",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-8",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-9",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-9",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "description": "Declared fixture e-a",
+            "id": "e-a",
+            "observed": 0,
+            "source_id": "synthetic-e-a"
+          },
+          {
+            "description": "Declared fixture e-noise-1",
+            "id": "e-noise-1",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-1"
+          },
+          {
+            "description": "Declared fixture e-noise-2",
+            "id": "e-noise-2",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-2"
+          },
+          {
+            "description": "Declared fixture e-noise-3",
+            "id": "e-noise-3",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-3"
+          },
+          {
+            "description": "Declared fixture e-noise-4",
+            "id": "e-noise-4",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-4"
+          },
+          {
+            "description": "Declared fixture e-noise-5",
+            "id": "e-noise-5",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-5"
+          },
+          {
+            "description": "Declared fixture e-noise-6",
+            "id": "e-noise-6",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-6"
+          },
+          {
+            "description": "Declared fixture e-noise-7",
+            "id": "e-noise-7",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-7"
+          },
+          {
+            "description": "Declared fixture e-noise-8",
+            "id": "e-noise-8",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-8"
+          },
+          {
+            "description": "Declared fixture e-noise-9",
+            "id": "e-noise-9",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-9"
+          }
+        ],
+        "links": [],
+        "reviewers": [],
+        "schema": "LC012-LEDGER-v0.1"
+      },
+      "no_oracle": {
+        "projection_or_receipt": {
+          "accepted": [
+            "a"
+          ],
+          "admitted": [],
+          "attacks": [],
+          "defeated": [],
+          "disputed": [],
+          "pending": [],
+          "qualifiers": [],
+          "support": [
+            "e-a"
+          ],
+          "undecided": [],
+          "value": "T"
+        }
+      },
+      "reassess": {
+        "projection_or_receipt": {
+          "after": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "after_cutoff": 3,
+          "after_ledger_sha256": "5e1a0be19342ba4b0b95483f9c8ef671f832ed408758b29702e448bbd8a88620",
+          "before": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "before_cutoff": 3,
+          "before_ledger_sha256": "5e1a0be19342ba4b0b95483f9c8ef671f832ed408758b29702e448bbd8a88620",
+          "changed_fields": [],
+          "context": "default",
+          "expression_sha256": "745dee695c4b174b9974f04a2d58daf9ea266d3772f616dd19539edc0a601918",
+          "operation": "REASSESS",
+          "predecessor_retained": true,
+          "query": 5
+        }
+      }
+    },
+    "S2.1": {
+      "default": {
+        "error_message": "oracle max ten claims",
+        "error_type": "ValueError"
+      },
+      "eligible": [
+        "a",
+        "noise-1",
+        "noise-2",
+        "noise-3",
+        "noise-4",
+        "noise-5",
+        "noise-6",
+        "noise-7",
+        "noise-8",
+        "noise-9",
+        "noise-10"
+      ],
+      "eligible_count": 11,
+      "input_sha256": "3b4ae94565b08e313733856b33e842767ff2cbc4d205da55d3a451ecaafa61f1",
+      "ledger": {
+        "admissions": [],
+        "claims": [
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "a",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "sealed",
+            "source_id": "e-a",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-1",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-1",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-2",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-2",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-3",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-3",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-4",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-4",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-5",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-5",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-6",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-6",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-7",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-7",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-8",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-8",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-9",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-9",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-10",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-10",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "description": "Declared fixture e-a",
+            "id": "e-a",
+            "observed": 0,
+            "source_id": "synthetic-e-a"
+          },
+          {
+            "description": "Declared fixture e-noise-1",
+            "id": "e-noise-1",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-1"
+          },
+          {
+            "description": "Declared fixture e-noise-2",
+            "id": "e-noise-2",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-2"
+          },
+          {
+            "description": "Declared fixture e-noise-3",
+            "id": "e-noise-3",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-3"
+          },
+          {
+            "description": "Declared fixture e-noise-4",
+            "id": "e-noise-4",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-4"
+          },
+          {
+            "description": "Declared fixture e-noise-5",
+            "id": "e-noise-5",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-5"
+          },
+          {
+            "description": "Declared fixture e-noise-6",
+            "id": "e-noise-6",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-6"
+          },
+          {
+            "description": "Declared fixture e-noise-7",
+            "id": "e-noise-7",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-7"
+          },
+          {
+            "description": "Declared fixture e-noise-8",
+            "id": "e-noise-8",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-8"
+          },
+          {
+            "description": "Declared fixture e-noise-9",
+            "id": "e-noise-9",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-9"
+          },
+          {
+            "description": "Declared fixture e-noise-10",
+            "id": "e-noise-10",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-10"
+          }
+        ],
+        "links": [],
+        "reviewers": [],
+        "schema": "LC012-LEDGER-v0.1"
+      },
+      "no_oracle": {
+        "projection_or_receipt": {
+          "accepted": [
+            "a"
+          ],
+          "admitted": [],
+          "attacks": [],
+          "defeated": [],
+          "disputed": [],
+          "pending": [],
+          "qualifiers": [],
+          "support": [
+            "e-a"
+          ],
+          "undecided": [],
+          "value": "T"
+        }
+      },
+      "reassess": {
+        "error_message": "oracle max ten claims",
+        "error_type": "ValueError"
+      }
+    },
+    "S2.2": {
+      "default": {
+        "projection_or_receipt": {
+          "accepted": [
+            "a"
+          ],
+          "admitted": [],
+          "attacks": [],
+          "defeated": [],
+          "disputed": [],
+          "pending": [],
+          "qualifiers": [],
+          "support": [
+            "e-a"
+          ],
+          "undecided": [],
+          "value": "T"
+        }
+      },
+      "eligible": [
+        "a",
+        "noise-1",
+        "noise-2",
+        "noise-3",
+        "noise-4",
+        "noise-5",
+        "noise-6",
+        "noise-7",
+        "noise-8",
+        "noise-9"
+      ],
+      "eligible_count": 10,
+      "input_sha256": "0d29808c80fabac8a4933d24d953bb8f20f5045cbab61c8dc93d4d039d0cd146",
+      "ledger": {
+        "admissions": [],
+        "claims": [
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "a",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "sealed",
+            "source_id": "e-a",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-1",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-1",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-2",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-2",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-3",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-3",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-4",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-4",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-5",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-5",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-6",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-6",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-7",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-7",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-8",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-8",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-9",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "unrelated",
+            "source_id": "e-noise-9",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "noise-10",
+            "kind": "observation",
+            "object": "B",
+            "observed": 4,
+            "predicate": "unrelated",
+            "source_id": "e-noise-10",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "description": "Declared fixture e-a",
+            "id": "e-a",
+            "observed": 0,
+            "source_id": "synthetic-e-a"
+          },
+          {
+            "description": "Declared fixture e-noise-1",
+            "id": "e-noise-1",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-1"
+          },
+          {
+            "description": "Declared fixture e-noise-2",
+            "id": "e-noise-2",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-2"
+          },
+          {
+            "description": "Declared fixture e-noise-3",
+            "id": "e-noise-3",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-3"
+          },
+          {
+            "description": "Declared fixture e-noise-4",
+            "id": "e-noise-4",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-4"
+          },
+          {
+            "description": "Declared fixture e-noise-5",
+            "id": "e-noise-5",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-5"
+          },
+          {
+            "description": "Declared fixture e-noise-6",
+            "id": "e-noise-6",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-6"
+          },
+          {
+            "description": "Declared fixture e-noise-7",
+            "id": "e-noise-7",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-7"
+          },
+          {
+            "description": "Declared fixture e-noise-8",
+            "id": "e-noise-8",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-8"
+          },
+          {
+            "description": "Declared fixture e-noise-9",
+            "id": "e-noise-9",
+            "observed": 0,
+            "source_id": "synthetic-e-noise-9"
+          },
+          {
+            "description": "Declared fixture e-noise-10",
+            "id": "e-noise-10",
+            "observed": 4,
+            "source_id": "synthetic-e-noise-10"
+          }
+        ],
+        "links": [],
+        "reviewers": [],
+        "schema": "LC012-LEDGER-v0.1"
+      },
+      "no_oracle": {
+        "projection_or_receipt": {
+          "accepted": [
+            "a"
+          ],
+          "admitted": [],
+          "attacks": [],
+          "defeated": [],
+          "disputed": [],
+          "pending": [],
+          "qualifiers": [],
+          "support": [
+            "e-a"
+          ],
+          "undecided": [],
+          "value": "T"
+        }
+      },
+      "reassess": {
+        "projection_or_receipt": {
+          "after": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "after_cutoff": 3,
+          "after_ledger_sha256": "0d29808c80fabac8a4933d24d953bb8f20f5045cbab61c8dc93d4d039d0cd146",
+          "before": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "before_cutoff": 3,
+          "before_ledger_sha256": "0d29808c80fabac8a4933d24d953bb8f20f5045cbab61c8dc93d4d039d0cd146",
+          "changed_fields": [],
+          "context": "default",
+          "expression_sha256": "745dee695c4b174b9974f04a2d58daf9ea266d3772f616dd19539edc0a601918",
+          "operation": "REASSESS",
+          "predecessor_retained": true,
+          "query": 5
+        }
+      }
+    }
+  },
+  "checks": {
+    "S1.0": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "S1.1": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "S1.2": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "S2.0": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "S2.1": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "S2.2": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "context": "default",
+  "expression": {
+    "kind": "observation",
+    "object": "B",
+    "op": "ATOM",
+    "predicate": "sealed",
+    "subject": "A"
+  },
+  "knowledge_cutoff": 3,
+  "query": 5,
+  "snapshot_arms": {
+    "S1.0": {
+      "eligible": [
+        "a"
+      ],
+      "exact_prefix": true,
+      "input_sha256": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "ledger": {
+        "admissions": [],
+        "claims": [
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "a",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "sealed",
+            "source_id": "e-a",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "description": "Declared fixture e-a",
+            "id": "e-a",
+            "observed": 0,
+            "source_id": "synthetic-e-a"
+          }
+        ],
+        "links": [],
+        "reviewers": [],
+        "schema": "LC012-LEDGER-v0.1"
+      },
+      "predecessor_sha256_after": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "predecessor_sha256_before": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "reassess": {
+        "projection_or_receipt": {
+          "after": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "after_cutoff": 3,
+          "after_ledger_sha256": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+          "before": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "before_cutoff": 3,
+          "before_ledger_sha256": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+          "changed_fields": [],
+          "context": "default",
+          "expression_sha256": "745dee695c4b174b9974f04a2d58daf9ea266d3772f616dd19539edc0a601918",
+          "operation": "REASSESS",
+          "predecessor_retained": true,
+          "query": 5
+        }
+      }
+    },
+    "S1.1": {
+      "eligible": [
+        "a",
+        "b"
+      ],
+      "exact_prefix": true,
+      "input_sha256": "68ec21592ccf657505c30ba7aed30a9132d81e99aa1b83ee10609c8c46011eab",
+      "ledger": {
+        "admissions": [],
+        "claims": [
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "a",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "sealed",
+            "source_id": "e-a",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "b",
+            "kind": "observation",
+            "object": "B",
+            "observed": 2,
+            "predicate": "sealed",
+            "source_id": "e-b",
+            "subject": "A",
+            "until": 20,
+            "value": "F"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "description": "Declared fixture e-a",
+            "id": "e-a",
+            "observed": 0,
+            "source_id": "synthetic-e-a"
+          },
+          {
+            "description": "Declared fixture e-b",
+            "id": "e-b",
+            "observed": 2,
+            "source_id": "synthetic-e-b"
+          }
+        ],
+        "links": [],
+        "reviewers": [],
+        "schema": "LC012-LEDGER-v0.1"
+      },
+      "predecessor_sha256_after": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "predecessor_sha256_before": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "reassess": {
+        "projection_or_receipt": {
+          "after": {
+            "accepted": [
+              "a",
+              "b"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a",
+              "e-b"
+            ],
+            "undecided": [],
+            "value": "U"
+          },
+          "after_cutoff": 3,
+          "after_ledger_sha256": "68ec21592ccf657505c30ba7aed30a9132d81e99aa1b83ee10609c8c46011eab",
+          "before": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "before_cutoff": 3,
+          "before_ledger_sha256": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+          "changed_fields": [
+            "accepted",
+            "support",
+            "value"
+          ],
+          "context": "default",
+          "expression_sha256": "745dee695c4b174b9974f04a2d58daf9ea266d3772f616dd19539edc0a601918",
+          "operation": "REASSESS",
+          "predecessor_retained": true,
+          "query": 5
+        }
+      }
+    },
+    "S1.2": {
+      "eligible": [
+        "a"
+      ],
+      "exact_prefix": true,
+      "input_sha256": "a7094367b36399b15cbccc1a2b0e116cab3d2a7c72eded91b1c114fe21052016",
+      "ledger": {
+        "admissions": [],
+        "claims": [
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "a",
+            "kind": "observation",
+            "object": "B",
+            "observed": 0,
+            "predicate": "sealed",
+            "source_id": "e-a",
+            "subject": "A",
+            "until": 20,
+            "value": "T"
+          },
+          {
+            "contexts": [
+              "default",
+              "lab"
+            ],
+            "from": 0,
+            "id": "b",
+            "kind": "observation",
+            "object": "B",
+            "observed": 4,
+            "predicate": "sealed",
+            "source_id": "e-b",
+            "subject": "A",
+            "until": 20,
+            "value": "F"
+          }
+        ],
+        "conditions": [],
+        "evidence": [
+          {
+            "description": "Declared fixture e-a",
+            "id": "e-a",
+            "observed": 0,
+            "source_id": "synthetic-e-a"
+          },
+          {
+            "description": "Declared fixture e-b",
+            "id": "e-b",
+            "observed": 4,
+            "source_id": "synthetic-e-b"
+          }
+        ],
+        "links": [],
+        "reviewers": [],
+        "schema": "LC012-LEDGER-v0.1"
+      },
+      "predecessor_sha256_after": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "predecessor_sha256_before": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+      "reassess": {
+        "projection_or_receipt": {
+          "after": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "after_cutoff": 3,
+          "after_ledger_sha256": "a7094367b36399b15cbccc1a2b0e116cab3d2a7c72eded91b1c114fe21052016",
+          "before": {
+            "accepted": [
+              "a"
+            ],
+            "admitted": [],
+            "attacks": [],
+            "defeated": [],
+            "disputed": [],
+            "pending": [],
+            "qualifiers": [],
+            "support": [
+              "e-a"
+            ],
+            "undecided": [],
+            "value": "T"
+          },
+          "before_cutoff": 3,
+          "before_ledger_sha256": "12c5dbe0da946e225d220a5181475c83d89efd0c50b529e571b759a2f08ac63a",
+          "changed_fields": [],
+          "context": "default",
+          "expression_sha256": "745dee695c4b174b9974f04a2d58daf9ea266d3772f616dd19539edc0a601918",
+          "operation": "REASSESS",
+          "predecessor_retained": true,
+          "query": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+test_asserted_current_authority_does_not_allow_dispatch (test_candidate.R01LocalContractTests.test_asserted_current_authority_does_not_allow_dispatch) ... ok
+test_bad_hash_refused (test_candidate.R01LocalContractTests.test_bad_hash_refused) ... ok
+test_claim_asserted_as_true_not_in_vocab (test_candidate.R01LocalContractTests.test_claim_asserted_as_true_not_in_vocab) ... ok
+test_dispatch_effect_refused (test_candidate.R01LocalContractTests.test_dispatch_effect_refused) ... ok
+test_duplicate_method_refused (test_candidate.R01LocalContractTests.test_duplicate_method_refused) ... ok
+test_expected_method_set_is_eleventh (test_candidate.R01LocalContractTests.test_expected_method_set_is_eleventh) ... ok
+test_invalid_stop_saturation_refused_as_local_claim (test_candidate.R01LocalContractTests.test_invalid_stop_saturation_refused_as_local_claim) ... ok
+test_mutation_effect_refused (test_candidate.R01LocalContractTests.test_mutation_effect_refused) ... ok
+test_none_selection_allowed_with_reason (test_candidate.R01LocalContractTests.test_none_selection_allowed_with_reason) ... ok
+test_none_selection_missing_reason_refused (test_candidate.R01LocalContractTests.test_none_selection_missing_reason_refused) ... ok
+test_package_integrity (test_candidate.R01LocalContractTests.test_package_integrity) ... ok
+test_selected_without_reason_refused (test_candidate.R01LocalContractTests.test_selected_without_reason_refused) ... ok
+test_selected_without_source_ref_refused (test_candidate.R01LocalContractTests.test_selected_without_source_ref_refused) ... ok
+test_source_archive_byte_corruption_detected (test_candidate.R01LocalContractTests.test_source_archive_byte_corruption_detected) ... ok
+test_unknown_method_refused (test_candidate.R01LocalContractTests.test_unknown_method_refused) ... ok
+test_unstated_action_performed_refused (test_candidate.R01LocalContractTests.test_unstated_action_performed_refused) ... ok
+test_valid_readonly_example (test_candidate.R01LocalContractTests.test_valid_readonly_example) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.032s
+
+OK

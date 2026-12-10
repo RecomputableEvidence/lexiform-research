@@ -1,0 +1,9 @@
+# Reproduce locally
+
+This bundle contains both raw results and the scripts that generated them. Use the exact pinned LC013 archive and the supplied R01 package; neither upstream checkout nor a live service is needed for evaluation. Tools require Python 3 and, for the same offline execution boundary, Linux user/network namespaces. Use a disposable directory.
+
+1. Obtain `LC-EXP-013-SCOPED-RELATIONSHIP-001.zip` from the pinned tag, verify its SHA-256 from `data/custody.json`, and extract to a new directory after checking member paths and types. For the custody check end to end, unpack the supplied outer R01 ZIP into a separate new directory (reject paths outside the root, special files, links and conflicting names); then run `python3 -B data/custody.py OUTER_R01_ZIP LC013_ZIP EXTRACTED_R01_PARENT NEW_LC013_RUNTIME_DIRECTORY`. The last path must not exist. The script compares the supplied outer ZIP to the extracted bytes, validates nested provenance and LC013 checksums, and extracts LC013.
+2. From `data/`, check the pre-execution file digests with `sed '1d' freeze.txt | sha256sum -c -`. Run `unshare -Urn env -i PATH=/usr/local/bin:/usr/bin:/bin LANG=C.UTF-8 python3 -B probe.py /path/to/LC-EXP-013-SCOPED-RELATIONSHIP-001 > /tmp/lc013-r01-repeat.json`. It should exit 0. Compare to `observations.json` with `cmp`.
+3. From the extracted R01 root, run `unshare -Urn env -i PATH=/usr/local/bin:/usr/bin:/bin LANG=C.UTF-8 python3 -B tools/validate_candidate.py --verify-package --case /absolute/path/to/data/case.json`. This checks package identity and case structure, not the validity of the methods or permission. The original session ran these checks separately (`r01-check.log`, `applied-case-check.log`).
+
+Use `sha256sum -c SHA256SUMS` from the bundle root to verify its files. `data/freeze.txt` is a local pre-execution timestamp/commitment for this narrow probe, not independent sealing.
