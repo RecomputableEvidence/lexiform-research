@@ -1,0 +1,15 @@
+# Tagged-baseline reexamination — 2026-12-06 UTC
+
+**Publication boundary:** Additive supplementary record, not part of the October 19 frozen v0.1.2 tag. No historical result is superseded; no independent qualification or deployment authority is established.
+
+- [Original examination report (byte-identical)](content.md).
+- [Archive identity and internal manifest log](data/verify-sources.log).
+- [Replay summary](data/replay/summary.tsv): 13/13 declared drivers returned 0 in this execution; LC009 was the archived reconstruction, not the missing original. Earlier 12/13 and later LC009 Replay 002 remain separate observations.
+- [Release forensics](data/release-forensics.json) and [strict publisher refusal](data/publisher-preflight.log): 225/230 strict matches, five newline differences.
+- [Object/environment record](data/object-environment.log).
+
+## Custody and completeness
+
+The original evidence ZIP, `Verified Evidence Packet and Reviewer Handoff.zip`, is 45,576 bytes, SHA-256 `ec259e395b11947f5a1a1edfbd60f14fa5a3b3ad3923d0a0370d79981182e3cc`. At preparation of this supplement, its ZIP CRC check and 37/37 internal SHA-256 entries matched. The report and selected records above are exact byte copies, checked against the recovered bundle and resulting Git blob identities. Full original ZIP and remaining raw logs/handoff material are not included in this partial public evidence transfer. The original report's references to omitted companions are retained, not reconstructed. No fresh experimental execution is asserted by this transfer.
+
+Frozen source: [exact commit](https://github.com/RecomputableEvidence/lexiform-research/tree/9c1ccdd32ed0d3e130f173eaed2a10e26457abdb). See also the distinct [October 19 portability erratum](../../docs/errata/LEXIFORM_V0_1_2_NEWLINE_PORTABILITY_ERRATUM_001.md).

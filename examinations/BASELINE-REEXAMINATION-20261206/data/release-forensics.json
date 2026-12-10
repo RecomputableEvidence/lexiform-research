@@ -1,0 +1,65 @@
+{
+  "listed": 230,
+  "unlisted_tracked": [
+    "RELEASE_SHA256SUMS.txt"
+  ],
+  "untracked_listed": [],
+  "mismatches": [
+    {
+      "path": "scripts/publish_github.ps1",
+      "listed": "089eb59d9c303b84affc914830c2ee5869c88724f8954924044b72cf6931689b",
+      "worktree": "63d91ed06513587fbd072f8b8763cab8db680db23552638a5576cd80d5559b6e",
+      "git_blob": "089eb59d9c303b84affc914830c2ee5869c88724f8954924044b72cf6931689b",
+      "lf": "089eb59d9c303b84affc914830c2ee5869c88724f8954924044b72cf6931689b",
+      "crlf": "63d91ed06513587fbd072f8b8763cab8db680db23552638a5576cd80d5559b6e",
+      "archived": null
+    },
+    {
+      "path": "source-views/LC-008/methods/lens_removal.txt",
+      "listed": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "worktree": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "git_blob": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "lf": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "crlf": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "archived": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184"
+    },
+    {
+      "path": "source-views/LC-009/methods/lens_removal.txt",
+      "listed": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "worktree": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "git_blob": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "lf": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "crlf": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "archived": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184"
+    },
+    {
+      "path": "source-views/LC-012/methods/lens_removal.txt",
+      "listed": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "worktree": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "git_blob": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "lf": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "crlf": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "archived": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184"
+    },
+    {
+      "path": "source-views/LC-013/methods/lens_removal.txt",
+      "listed": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "worktree": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "git_blob": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "lf": "85ddb02fc84c38f26ef8fa6c5e8b49ccbf14244608d1094b25824fe8b3a0a4ce",
+      "crlf": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "archived": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184"
+    }
+  ],
+  "views": {
+    "exact": 159,
+    "eol_only": [
+      "source-views/LC-008/methods/lens_removal.txt",
+      "source-views/LC-009/methods/lens_removal.txt",
+      "source-views/LC-012/methods/lens_removal.txt",
+      "source-views/LC-013/methods/lens_removal.txt"
+    ],
+    "other": [],
+    "missing_in_zip": []
+  }
+}

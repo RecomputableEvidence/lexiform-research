@@ -1,0 +1,10 @@
+recorded_utc=2026-12-06T18:27:23Z
+3ab50d2673ec696f14ab29c9ad8e283db51d83c3	refs/tags/lexiform-research-baseline-v0.1.2
+9c1ccdd32ed0d3e130f173eaed2a10e26457abdb	refs/tags/lexiform-research-baseline-v0.1.2^{}
+HEAD=9c1ccdd32ed0d3e130f173eaed2a10e26457abdb
+git verify-tag:
+error: no signature found
+tag_signature_check_exit=1
+git status porcelain (empty means clean):
+Python 3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]
+Linux x86_64

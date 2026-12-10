@@ -1,0 +1,21 @@
+PASS LC-EXP-001 16/16 sha256 manifest entries
+PASS LC-EXP-002 28/28 sha256 manifest entries
+PASS LC-EXP-003 28/28 sha256 manifest entries
+PASS LC-EXP-004 15/15 sha256 manifest entries
+PASS LC-EXP-005 19/19 sha256 manifest entries
+PASS LC-EXP-006 16/16 sha256 manifest entries
+PASS LC-EXP-007 13/13 sha256 manifest entries
+PASS LC-EXP-008 21/21 sha256 manifest entries
+PASS LC-EXP-009 39/39 sha256 manifest entries
+PASS LC-EXP-010 23/23 sha256 manifest entries
+PASS LC-EXP-011 21/21 sha256 manifest entries
+PASS LC-EXP-012 21/21 sha256 manifest entries
+PASS LC-EXP-013 28/28 sha256 manifest entries
+PASS EXTRA examinations/historical/LC-EXP-002-SEQUENTIAL-EXAM-002.zip
+PASS EXTRA examinations/historical/LC-EXP-008-INDEPENDENT-EXAM-001.zip
+{
+  "archive_count_verified": 13,
+  "manifest_entries_verified": 288,
+  "failed": [],
+  "standing_effect": "NONE"
+}

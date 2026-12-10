@@ -1,0 +1,26 @@
+{
+  "outer_sha256": "986896cda2501f6da0e3ea2cc438292b711eb0b82fcf331c2dc4230b629bfe96",
+  "outer_files": 36,
+  "initial_extraction_byte_verified": true,
+  "inner_sha256": "0bffb69b30078b0892abaf0cdc047400a781d6a4b0157e442c803f500cc95806",
+  "inner_files": 4,
+  "legacy_sha256": "85f811f72dc12353534fdc301ce92e6aef6f051da73e0d51cbba24545cad81cd",
+  "legacy_files": 129,
+  "subject_sha256": "5a2d9bb58c15065525d6862b6686e6e5965f4dea2585c7fe7bc0e60ce2d53926",
+  "subject_manifest_members": 28,
+  "manifest_exclusions": [
+    "LC-EXP-013-SCOPED-RELATIONSHIP-001/results/test_results_latest.json"
+  ],
+  "co_located_sources": {
+    "LMR": {
+      "member": "methods/lens_removal.txt",
+      "sha256": "f9a6c997a30148a9f84998c2817b2efca21e16445dc2db4b2dbd261d9499f184",
+      "byte_identical": true
+    },
+    "LSH": {
+      "member": "methods/LENS-SHIFT-METHOD-SPEC-v0.1.4-CANDIDATE.md",
+      "sha256": "841a12c1351df15cbabe794bf96577fe52ceab726903cee0f4e6a32bc1898e45",
+      "byte_identical": true
+    }
+  }
+}
